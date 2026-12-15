@@ -26,6 +26,11 @@
 
     <bool name="config_automatic_brightness_available">true</bool>
 
+    <!-- Use Microsoft's fused light sensor for automatic brightness. The plain type
+         android.sensor.light matches the right screen's sensor first, so the left screen's
+         sensor is never read. The fused sensor follows the uncovered side. -->
+    <string name="config_displayLightSensorType" translatable="false">microsoft.sensor.light_fusion</string>
+
     <!-- Radius of the software rounded corners. -->
     <dimen name="rounded_corner_radius">40px</dimen>
     <!-- Adjustment for software rounded corners since corners aren't perfectly round. -->
